@@ -1,0 +1,32 @@
+/* === PÁGINA DE ERROR === */
+.error-main {
+  margin-top: 120px;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.error-main h1 {
+  font-size: 3rem;
+  color: palevioletred;
+  margin-bottom: 20px;
+}
+
+.error-main p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.boton-volver {
+  display: inline-block;
+  background-color: palevioletred;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.boton-volver:hover {
+  background-color: hotpink;
+}

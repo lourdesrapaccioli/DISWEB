@@ -1,0 +1,22 @@
+/* 
+ * HOJA DE ESTILOS PRINCIPAL
+ * Sex and the City - Sitio Web
+ * 
+ * Esta hoja importa todos los módulos CSS del sitio
+ * Solo es necesario vincular este archivo en los HTML
+ */
+
+/* 1. Fuentes externas */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* 2. Base y reset */
+@import url('base.css');
+
+/* 4. Layout (estructura general) */
+@import url('layout.css');
+
+/* 5. Componentes */
+@import url('components.css');
+
+@import url('animacion.css');
+
